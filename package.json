@@ -1,0 +1,23 @@
+{
+  "name": "vad-dfa-monitor",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Interactive finite-state alarm monitor for a simplified (illustrative) ventricular assist pump. CS 6041 Track A project.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "eval": "node scripts/eval.js"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.8"
+  }
+}
